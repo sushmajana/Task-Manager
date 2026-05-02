@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "_id": "4216062b-f664-4fff-a78b-068f2a0d393b",
+      "name": "Sushma",
+      "email": "sushmajana932@gmail.com",
+      "password": "$2a$10$4DVGIyULGZoMhkFnONOg8uHs2jbjjPCOjqeqXhq1WU6Jo4SfT0i7m",
+      "createdAt": "2026-05-02T12:45:31.887Z"
+    }
+  ],
+  "tasks": [
+    {
+      "_id": "604befb4-c80d-4321-9e4e-70726060ed96",
+      "userId": "4216062b-f664-4fff-a78b-068f2a0d393b",
+      "title": "plan a trip",
+      "description": "",
+      "priority": "low",
+      "completed": false,
+      "dueDate": "2026-05-04",
+      "createdAt": "2026-05-02T12:45:52.906Z",
+      "updatedAt": "2026-05-02T13:00:49.922Z"
+    }
+  ]
+}
